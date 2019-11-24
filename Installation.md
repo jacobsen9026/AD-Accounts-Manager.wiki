@@ -5,3 +5,4 @@
 1. Set default document to index.php as highest priority
 1. Unzip source code into wwwroot
 1. Open web server's hostname in a browser
+1. Follow onscreen instructions
