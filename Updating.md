@@ -1,0 +1,5 @@
+## Manual Update
+Currently the only option is a manual update. (Self-Update Planned)
+
+To update the WebApp to the latest version. Simply download the source as a zip and extract to the webserver root folder.
+That's it.
