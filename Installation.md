@@ -4,3 +4,4 @@
 1. Configure IIS Application Pool to run on a domain administrator credential
 1. Set default document to index.php as highest priority
 1. Unzip source code into wwwroot
+1. Open web server's hostname in a browser
