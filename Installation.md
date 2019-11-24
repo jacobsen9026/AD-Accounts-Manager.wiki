@@ -3,3 +3,4 @@
 1. Install the PHP plugin via the Windows IIS Extensions
 1. Configure IIS Application Pool to run on a domain administrator credential
 1. Set default document to index.php as highest priority
+1. Unzip source code into wwwroot
