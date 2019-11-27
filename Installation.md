@@ -5,5 +5,6 @@
 1. Set default document to index.php as highest priority
 1. [Download the latest release from GitHub](https://github.com/jacobsen9026/School-Accounts-Manager/releases)
 1. Unzip source code into wwwroot
+1. Set Website Directory Root to /public folder within wwwroot
 1. Open web server's hostname in a browser
 1. Follow onscreen instructions
